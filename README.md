@@ -1,7 +1,3 @@
-<img width="960" height="336" alt="image" src="https://github.com/user-attachments/assets/38de2d6e-598d-4e80-81a8-5122401d7946" />
-
-
-
 $ python manage.py showmigrations career
 
 career <br>
