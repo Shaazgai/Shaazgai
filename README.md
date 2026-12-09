@@ -1,8 +1,8 @@
 $ python manage.py showmigrations career
 
 career
- [X] 0001_html_css_javascript
- [X] 0002_react_nextjs
- [X] 0003_web3_nft_marketplace
- [X] 0004_university_systems
+ [X] 0001_html_css_javascript <br>
+ [X] 0002_react_nextjs <br>
+ [X] 0003_web3_nft_marketplace <br>
+ [X] 0004_university_systems <br>
  [ ] 0005_backend_developer     ← applying...
