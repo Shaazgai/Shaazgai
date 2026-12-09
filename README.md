@@ -1,57 +1,72 @@
-<!-- <p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjZzc2JzY3d6bXpzODJiN2huNG12OTd1cHl6dmtrNzdrd2NsZWp3MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1gR450uSGV0cICgirT/giphy.gif" width="1080"  />
-</p> -->
 <p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnpqbzk5d2Uwb3ZqczU5cDkxMHQ4NGRnM3loMW53NXUzMGx3MGFmciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ckr4W2ppxPBeIF8dx4/giphy.gif" width="1080"  />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=700&height=60&lines=PLAYER+1+READY...;Hi%2C+I'm+Batzorig+Bolormaa;Frontend+%E2%86%92+Backend+Quest+%F0%9F%90%8D" alt="typing" />
 </p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Shaazgai&color=blue)
-
-<p align="center" text="32px">
-👋 Hi, my name is Batzorig Bolormaa
+<p align="center">
+  <img src="./assets/pixel-dev.svg" width="352" alt="pixel developer at desk" />
 </p>
 
-## Rapid Fire
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shaazgai&color=3776ab&style=flat-square&label=PLAYER+VISITS" />
+</p>
 
-- 💼 I'm currently working on:  
-  🎓 **University internal management systems**
+<p align="center">🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨</p>
 
-- 🌱 I'm currently learning:  
-  🐍 **Python, Django, Django REST Framework, backend architecture**
+## 🎮 PLAYER CARD
 
-- 🔁 Previous experience:  
-  **Frontend development & Web3 / NFT platforms**
+```
+┌──────────────────────────────────────┐
+│ NAME   : Batzorig Bolormaa           │
+│ CLASS  : Backend Developer (in prog) │
+│ GUILD  : University Systems          │
+│ HP     : ██████████ 100%             │
+│ XP     : ██████░░░░ leveling up...   │
+└──────────────────────────────────────┘
+```
 
-- 🎯 Current focus:  
-  **Backend Developer (Django / Python)**
+## 📜 QUEST LOG
 
-## 🛠 Skills
+| Status | Quest |
+| :----: | :---- |
+| ⚔️ **ACTIVE** | Building **university internal management systems** |
+| 📖 **LEARNING** | 🐍 Python · Django · DRF · backend architecture |
+| 🏆 **COMPLETED** | Frontend development & Web3 / NFT platforms |
+| 🎯 **NEXT BOSS** | Become a solid **Backend Developer** (Django / Python) |
 
-## Tech Stack
+## 🎒 INVENTORY
 
-### Frontend (Experience)
-Next.js · React.js · Tailwind CSS · Shadcn UI · Mantine UI · Reactstrap · Zustand · React Query · HTML5/CSS3/SCSS · Reactstrap
+**⚔️ Frontend** `LV. MAX-ish`
+```
+Next.js · React.js · Tailwind CSS · Shadcn UI · Mantine UI
+Reactstrap · Zustand · React Query · HTML5 / CSS3 / SCSS
+```
 
-### Backend (Learning & Practicing)
+**🧪 Backend** `LV. growing`
+```
 Python · Django · Django REST Framework · Web API · PostgreSQL
+```
 
+**🪙 Web3** `LEGACY ITEM`
+```
+NFT Marketplace · Wallet integration · Blockchain loyalty & rewards
+```
 
-### Web3 / Blockchain (Previous Experience)
-NFT Marketplace · Wallet integration · Blockchain-based loyalty & reward systems
+## 🕹️ POWER-UPS
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
+![Shadcn UI](https://img.shields.io/badge/Shadcn_UI-000000?style=flat-square)
+![Mantine](https://img.shields.io/badge/Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white)
+![Reactstrap](https://img.shields.io/badge/Reactstrap-61DAFB?style=flat-square&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffd43b)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 
+<p align="center">🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨🟦🟨</p>
 
-[![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white&labelColor=2D2D2D)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=282C34)](https://reactjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white&labelColor=0C4A6E)](https://tailwindcss.com/)
-[![Shadcn UI](https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&labelColor=111111)](https://ui.shadcn.com/)
-[![Mantine UI](https://img.shields.io/badge/Mantine_UI-000000?style=for-the-badge&labelColor=1C1C1C)](https://mantine.dev/)
-[![Reactstrap](https://img.shields.io/badge/Reactstrap-61DAFB?style=for-the-badge&labelColor=20232A)](https://reactstrap.github.io/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=D8491B)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=125DA3)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=306998)](https://www.python.org/)
-[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white&labelColor=0C1E14)](https://www.djangoproject.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=264B7A)](https://www.postgresql.org/)
-
-
-
+<p align="center">
+  <code>[ INSERT COFFEE ☕ TO CONTINUE ]</code>
+</p>
