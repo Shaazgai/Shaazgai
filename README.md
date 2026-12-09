@@ -1,6 +1,6 @@
 $ python manage.py showmigrations career
 
-career
+career <br>
  [X] 0001_html_css_javascript <br>
  [X] 0002_react_nextjs <br>
  [X] 0003_web3_nft_marketplace <br>
